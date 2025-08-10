@@ -1,3 +1,0 @@
-com.example.jnitest.test
-style WhiteBackgroundDialogTheme
-style WhiteBackgroundTheme

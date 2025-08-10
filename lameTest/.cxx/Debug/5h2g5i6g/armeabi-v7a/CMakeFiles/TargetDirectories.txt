@@ -1,3 +1,0 @@
-E:/StudyProjects/7_12/lameTest/.cxx/Debug/5h2g5i6g/armeabi-v7a/CMakeFiles/lamelibrarytest.dir
-E:/StudyProjects/7_12/lameTest/.cxx/Debug/5h2g5i6g/armeabi-v7a/CMakeFiles/edit_cache.dir
-E:/StudyProjects/7_12/lameTest/.cxx/Debug/5h2g5i6g/armeabi-v7a/CMakeFiles/rebuild_cache.dir

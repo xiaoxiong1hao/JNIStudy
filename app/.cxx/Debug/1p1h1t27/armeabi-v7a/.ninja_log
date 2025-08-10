@@ -1,9 +1,0 @@
-# ninja log v5
-0	257	7740352685002670	CMakeFiles/math_library.dir/mathoperation.c.o	451f053bdb603dff
-259	697	7740352689367278	E:/StudyProjects/7_12/app/build/intermediates/cxx/Debug/1p1h1t27/obj/armeabi-v7a/libmath_library.so	4a7e7178c3a1ea9f
-0	150	0	clean	acfc5630a03f64bc
-1	488	7740380490367221	build.ninja	cc4117a92dd854e7
-3	211	7740380496104838	CMakeFiles/math_library.dir/mathoperation.c.o	451f053bdb603dff
-212	600	7740380499896889	E:/StudyProjects/7_12/app/build/intermediates/cxx/Debug/1p1h1t27/obj/armeabi-v7a/libmath_library.so	52e67fff0f6e8ae9
-3	313	7740871193835265	CMakeFiles/math_library.dir/mathoperation.c.o	451f053bdb603dff
-314	740	7740871198141231	E:/StudyProjects/7_12/app/build/intermediates/cxx/Debug/1p1h1t27/obj/armeabi-v7a/libmath_library.so	52e67fff0f6e8ae9

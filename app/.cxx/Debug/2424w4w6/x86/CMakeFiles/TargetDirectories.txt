@@ -1,3 +1,0 @@
-E:/StudyProjects/7_12/app/.cxx/Debug/2424w4w6/x86/CMakeFiles/math_operation.dir
-E:/StudyProjects/7_12/app/.cxx/Debug/2424w4w6/x86/CMakeFiles/edit_cache.dir
-E:/StudyProjects/7_12/app/.cxx/Debug/2424w4w6/x86/CMakeFiles/rebuild_cache.dir
