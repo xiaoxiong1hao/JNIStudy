@@ -1,0 +1,3 @@
+E:/StudyProjects/7_12/lameTest/.cxx/RelWithDebInfo/6z1a636w/arm64-v8a/CMakeFiles/lamelibrarytest.dir
+E:/StudyProjects/7_12/lameTest/.cxx/RelWithDebInfo/6z1a636w/arm64-v8a/CMakeFiles/edit_cache.dir
+E:/StudyProjects/7_12/lameTest/.cxx/RelWithDebInfo/6z1a636w/arm64-v8a/CMakeFiles/rebuild_cache.dir

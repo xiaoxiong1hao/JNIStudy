@@ -1,0 +1,10 @@
+# ninja log v5
+0	254	7740372482903455	CMakeFiles/math_library.dir/mathoperation.c.o	5180de11a0df3543
+264	696	7740372487282347	E:/StudyProjects/7_12/app/build/intermediates/cxx/Debug/1p1h1t27/obj/arm64-v8a/libmath_library.so	e43994eb612ebe8b
+2	238	7740374827264391	CMakeFiles/math_library.dir/mathoperation.c.o	5180de11a0df3543
+238	730	7740374832133034	E:/StudyProjects/7_12/app/build/intermediates/cxx/Debug/1p1h1t27/obj/arm64-v8a/libmath_library.so	e43994eb612ebe8b
+0	137	0	clean	acfc5630a03f64bc
+3	443	7740380481550576	CMakeFiles/math_library.dir/mathoperation.c.o	5180de11a0df3543
+444	803	7740380485131643	E:/StudyProjects/7_12/app/build/intermediates/cxx/Debug/1p1h1t27/obj/arm64-v8a/libmath_library.so	e43994eb612ebe8b
+4	255	7740871183790223	CMakeFiles/math_library.dir/mathoperation.c.o	5180de11a0df3543
+256	747	7740871188711312	E:/StudyProjects/7_12/app/build/intermediates/cxx/Debug/1p1h1t27/obj/arm64-v8a/libmath_library.so	e43994eb612ebe8b

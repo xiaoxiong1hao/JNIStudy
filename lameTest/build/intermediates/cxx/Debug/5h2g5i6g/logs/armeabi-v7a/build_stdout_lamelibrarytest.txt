@@ -1,0 +1,3 @@
+ninja: Entering directory `E:\StudyProjects\7_12\lameTest\.cxx\Debug\5h2g5i6g\armeabi-v7a'
+[1/2] Building CXX object CMakeFiles/lamelibrarytest.dir/lameTest.cpp.o
+[2/2] Linking CXX shared library E:\StudyProjects\7_12\lameTest\build\intermediates\cxx\Debug\5h2g5i6g\obj\armeabi-v7a\liblamelibrarytest.so

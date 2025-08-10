@@ -1,0 +1,107 @@
+[
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\bitstream.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\bitstream.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\bitstream.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\encoder.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\encoder.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\encoder.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\fft.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\fft.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\fft.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\gain_analysis.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\gain_analysis.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\gain_analysis.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\id3tag.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\id3tag.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\id3tag.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\lame.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\lame.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\lame.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\mpglib_interface.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\mpglib_interface.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\mpglib_interface.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\newmdct.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\newmdct.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\newmdct.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\presets.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\presets.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\presets.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\psymodel.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\psymodel.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\psymodel.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\quantize.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\quantize.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\quantize.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\quantize_pvt.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\quantize_pvt.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\quantize_pvt.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\reservoir.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\reservoir.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\reservoir.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\set_get.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\set_get.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\set_get.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\tables.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\tables.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\tables.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\takehiro.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\takehiro.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\takehiro.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\util.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\util.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\util.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\vbrquantize.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\vbrquantize.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\vbrquantize.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\VbrTag.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\VbrTag.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\VbrTag.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\version.c.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\version.c",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\version.c"
+},
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/2h6jzah5/arm64-v8a",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=aarch64-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dlamelibrarytest_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -frtti -fexceptions -DSTDC_HEADERS -fno-limit-debug-info  -fPIC -o CMakeFiles\\lamelibrarytest.dir\\lameTest.cpp.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\lameTest.cpp",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\lameTest.cpp"
+}
+]

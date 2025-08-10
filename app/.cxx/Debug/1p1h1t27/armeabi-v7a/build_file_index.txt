@@ -1,0 +1,1 @@
+E:\StudyProjects\7_12\app\src\main\cpp\CMakeLists.txt

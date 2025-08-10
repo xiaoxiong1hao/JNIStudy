@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "E:\\StudyProjects\\JNIStudy\\lameTest\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "E:\\DevelopEnviroment\\SDK\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "E:\\StudyProjects\\JNIStudy\\lameTest\\.cxx\\Debug\\5h2g5i6g\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "E:\\DevelopEnviroment\\SDK\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "E:\\StudyProjects\\JNIStudy\\lameTest\\.cxx\\Debug\\5h2g5i6g\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "lamelibrarytest::@6890427a1f51a3e7e1df": {
+      "artifactName": "lamelibrarytest",
+      "abi": "arm64-v8a",
+      "output": "E:\\StudyProjects\\JNIStudy\\lameTest\\build\\intermediates\\cxx\\Debug\\5h2g5i6g\\obj\\arm64-v8a\\liblamelibrarytest.so",
+      "runtimeFiles": []
+    }
+  }
+}

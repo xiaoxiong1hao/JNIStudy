@@ -1,0 +1,7 @@
+[
+{
+  "directory": "E:/StudyProjects/7_12/lameTest/.cxx/Debug/4d3y673o/x86",
+  "command": "E:\\DevelopEnviroment\\SDK\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=i686-none-linux-android24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dmain_EXPORTS -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -o CMakeFiles\\main.dir\\main.cpp.o -c E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\main.cpp",
+  "file": "E:\\StudyProjects\\7_12\\lameTest\\src\\main\\cpp\\main.cpp"
+}
+]

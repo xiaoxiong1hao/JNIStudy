@@ -1,0 +1,99 @@
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-march=armv7-a;-mthumb;-Wformat;-Werror=format-security;;-frtti;-fexception
+Id flags: -c;--target=armv7-none-linux-androideabi24 
+
+The output was:
+1
+clang++: error: unknown argument '-fexception'; did you mean '-fexceptions'?
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-march=armv7-a;-mthumb;-Wformat;-Werror=format-security;;-frtti;-fexception
+Id flags:  
+
+The output was:
+1
+clang++: error: unknown argument '-fexception'; did you mean '-fexceptions'?
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-march=armv7-a;-mthumb;-Wformat;-Werror=format-security;;-frtti;-fexception
+Id flags: -c 
+
+The output was:
+1
+clang++: error: unknown argument '-fexception'; did you mean '-fexceptions'?
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-march=armv7-a;-mthumb;-Wformat;-Werror=format-security;;-frtti;-fexception
+Id flags: --c++ 
+
+The output was:
+1
+clang++: error: unknown argument '-fexception'; did you mean '-fexceptions'?
+clang++: error: unknown argument: '--c++'
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-march=armv7-a;-mthumb;-Wformat;-Werror=format-security;;-frtti;-fexception
+Id flags: --ec++ 
+
+The output was:
+1
+clang++: error: unknown argument '-fexception'; did you mean '-fexceptions'?
+clang++: error: unknown argument: '--ec++'
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-march=armv7-a;-mthumb;-Wformat;-Werror=format-security;;-frtti;-fexception
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+1
+clang++: error: unknown argument '-fexception'; did you mean '-fexceptions'?
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-march=armv7-a;-mthumb;-Wformat;-Werror=format-security;;-frtti;-fexception
+Id flags: -c;-I__does_not_exist__ 
+
+The output was:
+1
+clang++: error: unknown argument '-fexception'; did you mean '-fexceptions'?
+
+
+Detecting CXX compiler ABI info failed to compile with the following output:
+Change Dir: E:/StudyProjects/7_12/app/.cxx/Debug/34tevq54/armeabi-v7a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):E:\DevelopEnviroment\SDK\cmake\3.22.1\bin\ninja.exe cmTC_8bf3d && [1/2] Building CXX object CMakeFiles/cmTC_8bf3d.dir/CMakeCXXCompilerABI.cpp.o
+FAILED: CMakeFiles/cmTC_8bf3d.dir/CMakeCXXCompilerABI.cpp.o 
+E:\DevelopEnviroment\SDK\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=armv7-none-linux-androideabi24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat  -frtti -fexception  -fPIE   -v -MD -MT CMakeFiles/cmTC_8bf3d.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles\cmTC_8bf3d.dir\CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_8bf3d.dir/CMakeCXXCompilerABI.cpp.o -c E:/DevelopEnviroment/SDK/cmake/3.22.1/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+clang++: error: unknown argument '-fexception'; did you mean '-fexceptions'?
+Android (12027248, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+Target: armv7-none-linux-android24
+Thread model: posix
+InstalledDir: E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/bin
+ninja: build stopped: subcommand failed.
+
+
+
+
+Determining if the CXX compiler works failed with the following output:
+Change Dir: E:/StudyProjects/7_12/app/.cxx/Debug/34tevq54/armeabi-v7a/CMakeFiles/CMakeTmp
+
+Run Build Command(s):E:\DevelopEnviroment\SDK\cmake\3.22.1\bin\ninja.exe cmTC_a6b0b && [1/2] Building CXX object CMakeFiles/cmTC_a6b0b.dir/testCXXCompiler.cxx.o
+FAILED: CMakeFiles/cmTC_a6b0b.dir/testCXXCompiler.cxx.o 
+E:\DevelopEnviroment\SDK\ndk\27.0.12077973\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=armv7-none-linux-androideabi24 --sysroot=E:/DevelopEnviroment/SDK/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -frtti -fexception  -fPIE -MD -MT CMakeFiles/cmTC_a6b0b.dir/testCXXCompiler.cxx.o -MF CMakeFiles\cmTC_a6b0b.dir\testCXXCompiler.cxx.o.d -o CMakeFiles/cmTC_a6b0b.dir/testCXXCompiler.cxx.o -c E:/StudyProjects/7_12/app/.cxx/Debug/34tevq54/armeabi-v7a/CMakeFiles/CMakeTmp/testCXXCompiler.cxx
+clang++: error: unknown argument '-fexception'; did you mean '-fexceptions'?
+ninja: build stopped: subcommand failed.
+
+
+
